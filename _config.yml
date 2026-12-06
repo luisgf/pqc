@@ -1,0 +1,6 @@
+# Configuración de GitHub Pages (tema por defecto, sin dependencias).
+# "title" debe coincidir con el título (H1) del README para que no salga duplicado.
+title: "Migración postcuántica: estado real del soporte y lo que cuesta"
+tagline: "Diciembre de 2026"
+description: "Estado del soporte de criptografía postcuántica a diciembre de 2026: librerías, sistemas operativos, tamaños de clave, rendimiento y protocolos de autenticación."
+lang: es
